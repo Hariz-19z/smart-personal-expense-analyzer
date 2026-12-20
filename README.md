@@ -20,7 +20,7 @@ This project was built to practice data analysis and visualization using Python 
 - Seaborn
 - Jupyter Notebook
 
-## Project Structure
+## Project Structures
 
 ```text
 smart-personal-expense-analyzer/
