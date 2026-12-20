@@ -1,6 +1,6 @@
 # Smart Personal Expense Analyzer
 
-## Overview
+## Overview of the project
 The Smart Personal Expense Analyzer is a Python-based data analysis project that analyzes personal expenses to identify spending patterns, compare categories, and understand daily spending behavior.
 
 This project was built to practice data analysis and visualization using Python libraries.
